@@ -27,24 +27,6 @@ Scan-to-Pick walks a warehouse picker through an order batch one line at a time.
 - **No over-picking.** Every scan is an atomic database update, so double scans count once.
 - **Made for small screens.** Designed for a 360px phone.
 
-## Getting started
-
-You need Node.js 18.17 or newer and a PostgreSQL database.
-
-```bash
-git clone https://github.com/AbdulSamadAlvi73/scan-to-pick.git
-cd scan-to-pick
-npm install
-cp .env.example .env.local    # then add your PostgreSQL connection string
-npm run db:setup              # create the tables
-npm run db:seed               # load the demo batch
-npm run dev
-```
-
-Open [localhost:3000](http://localhost:3000) for the picker and [localhost:3000/barcodes](http://localhost:3000/barcodes) for a sheet of test barcodes to scan.
-
-Run the 10 automated tests with `npm test`.
-
 ---
 
 <div align="center">
